@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "gatewayKey",
+      "description": "Azure MCP Platform APIM subscription key",
+      "password": true
+    }
+  ],
+  "servers": {
+    "firecrawlMcpViaApim": {
+      "type": "http",
+      "url": "https://apim-azure-mcp-platform-dev.azure-api.net/firecrawl-mcp/mcp",
+      "headers": {
+        "Ocp-Apim-Subscription-Key": "${input:gatewayKey}"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+subscription_id = "<azure-subscription-id>"
+
+resource_group_name       = "rg-azure-mcp-platform-dev"
+location                  = "westeurope"
+api_management_name       = "apim-azure-mcp-platform-dev"
+api_center_name           = "apic-azure-mcp-platform-dev"
+api_center_workspace_name = "default"
+api_center_environment_name = "apim-dev"
+apim_product_id           = "mcp-poc"
+
+tags = {
+  project     = "azure-mcp-firecrawl-poc"
+  environment = "dev"
+  managedBy   = "terraform"
+}
